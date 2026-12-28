@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batu Api — Volcanic Lake Curling</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="rink" width="1280" height="720" aria-label="Batu Api curling sheet"></canvas>
+  <nav id="calls" aria-label="Shot calls">
+    <button data-call="draw" class="call active">DRAW <span>to the button</span></button>
+    <button data-call="guard" class="call">GUARD <span>protect the house</span></button>
+    <button data-call="takeout" class="call">TAKEOUT <span>hit and stay</span></button>
+    <button data-call="freeze" class="call">FREEZE <span>kiss their stone</span></button>
+    <button id="curl-left" class="tool">Q&nbsp; curl left</button>
+    <button id="curl-right" class="tool">curl right&nbsp; E</button>
+    <button id="release">RELEASE&nbsp; Enter</button>
+    <button id="sweep" class="tool">HOLD TO SWEEP&nbsp; Space</button>
+    <button id="restart" class="tool">New match&nbsp; R</button>
+  </nav>
+  <p id="help">Mouse aims the broom line. Arrow keys set weight. Q / E choose the curl. Enter releases.
+  While your stone slides, hold Space and steer with the mouse: sweeping carries it farther and bends the line.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
